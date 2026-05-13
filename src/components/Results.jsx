@@ -21,13 +21,30 @@ const toppers2025ssc = [
   { name: 'Nikita Mankar', score: '83.40%', extra: '10th SSC', course: '10th SSC 2025', emoji: '⭐', color: 'from-emerald-500 to-teal-600' },
 ];
 
-const toppers2024 = [
-  { name: 'Nukul Bodekar', score: '87.17%', extra: 'MHT-CET 90%', course: '12th Result 2024', emoji: '🥇', color: 'from-amber-400 to-orange-500' },
-  { name: 'Ruchita Sawarkar', score: '73.60%', extra: 'MHT-CET 80.13%', course: '12th Result 2024', emoji: '🥈', color: 'from-slate-300 to-slate-500' },
-  { name: 'Karan Dhoke', score: '73.20%', extra: 'MHT-CET 80.50%', course: '12th Result 2024', emoji: '🥉', color: 'from-amber-600 to-amber-800' },
-  { name: 'Riya Kumbhare', score: '72.83%', extra: 'MHT-CET 88%, B.Sc-Nursing 96.85%', course: '12th Result 2024', emoji: '⭐', color: 'from-azure-500 to-blue-600' },
-  { name: 'Samiksha Chahande', score: '82.60%', extra: '10th English Medium', course: '10th Result 2024', emoji: '⭐', color: 'from-emerald-500 to-teal-600' },
-  { name: 'Shreyash Badole', score: '77.80%', extra: '10th English Medium', course: '10th Result 2024', emoji: '⭐', color: 'from-indigo-500 to-purple-600' },
+const toppers2026 = [
+  { name: 'Samyak Dhabarde', score: '85%', extra: 'MHT-CET 90%', course: '12th Result 2024', emoji: '🥇', color: 'from-amber-400 to-orange-500' },
+
+  { name: 'Krishna Matlane', score: '80.93%', extra: 'MHT-CET 80.13%', course: '12th Result 2024', emoji: '🥈', color: 'from-slate-300 to-slate-500' },
+
+  { name: 'Shrushti Chouhan', score: '73%', extra: 'MHT-CET 80.50%', course: '12th Result 2024', emoji: '🥉', color: 'from-amber-600 to-amber-800' },
+
+  { name: 'Arya Dhobale', score: '72.83%', extra: 'MHT-CET 88%, B.Sc-Nursing 96.85%', course: '12th Result 2024', emoji: '⭐', color: 'from-azure-500 to-blue-600' },
+
+  { name: 'Divya Kumbhare', score: '71.67%', extra: '10th English Medium', course: '10th Result 2024', emoji: '⭐', color: 'from-emerald-500 to-teal-600' },
+
+  { name: 'Riya Chafale', score: '71%', extra: '10th English Medium', course: '10th Result 2024', emoji: '⭐', color: 'from-indigo-500 to-purple-600' },
+
+  { name: 'Samiksha Chahande', score: '71%', extra: '10th English Medium', course: '10th Result 2024', emoji: '⭐', color: 'from-pink-500 to-rose-600' },
+
+  { name: 'Janvi Ingole', score: '70.85%', extra: '10th English Medium', course: '10th Result 2024', emoji: '⭐', color: 'from-cyan-500 to-blue-600' },
+
+  { name: 'Tanisha Sawarkar', score: '70%', extra: '10th English Medium', course: '10th Result 2024', emoji: '⭐', color: 'from-violet-500 to-fuchsia-600' },
+
+  { name: 'Atharv Devhare', score: '70%', extra: '10th English Medium', course: '10th Result 2024', emoji: '⭐', color: 'from-orange-500 to-red-600' },
+
+  { name: 'Arohi Rokade', score: '70%', extra: '10th English Medium', course: '10th Result 2024', emoji: '⭐', color: 'from-green-500 to-emerald-600' },
+
+  { name: 'Anushka Rangari', score: '70%', extra: '10th English Medium', course: '10th Result 2024', emoji: '⭐', color: 'from-blue-500 to-indigo-600' },
 ];
 
 const stats = [
@@ -77,7 +94,7 @@ const TopperCard = ({ t }) => (
 const Results = () => {
   const [activeYear, setActiveYear] = useState('2025');
   const sectionRef = useScrollReveal();
-  const toppers = activeYear === '2025' ? [...toppers2025, ...toppers2025ssc] : toppers2024;
+  const toppers = activeYear === '2025' ? [...toppers2025, ...toppers2025ssc] : toppers2026;
 
   return (
     <section id="results" ref={sectionRef} className="relative py-20 overflow-hidden lg:py-28">
@@ -121,7 +138,7 @@ const Results = () => {
 
         {/* Year tabs */}
         <div className="flex justify-center gap-3 mb-8 reveal">
-          {['2025', '2024'].map(yr => (
+          {['2025', '2026'].map(yr => (
             <button key={yr} onClick={() => setActiveYear(yr)}
               className={`px-6 py-2.5 rounded-xl font-bold text-sm transition-all ${activeYear === yr ? 'btn-vip text-white shadow-lg' : 'glass text-slate-400 hover:text-white'}`}>
               {yr} Results
@@ -135,7 +152,7 @@ const Results = () => {
   
   md:h-[500px] 
   lg:h-[700px]" >
-            <img src={activeYear === '2025' ? '/images/img8.jpeg' : '/images/img9.jpeg'}
+            <img src={activeYear === '2025' ? '/images/img8.jpeg' : '/images/img22.png'}
               alt={`VIP Coaching ${activeYear} Results`}
               className="object-cover w-32 h-32 sm:w-48 sm:h-48 md:w-64 md:h-64 lg:w-80 lg:h-80" />
           </div>
