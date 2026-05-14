@@ -11,6 +11,7 @@ const photos = [
   { src: '/images/img4.jpeg', caption: 'Interactive Science Class', tag: 'Classroom' },
   { src: '/images/img14.jpeg', caption: 'Interactive Science Class', tag: 'Classroom' },
   { src: '/images/img6.jpeg', caption: 'Students Engaged in Learning', tag: 'Students' },
+  { src: '/images/img23.jpeg', caption: 'Students Engaged in Learning', tag: 'Students' },
   { src: '/images/img17.png', caption: 'VIP Coaching Office', tag: 'Facility' },
   { src: '/images/img19.png', caption: 'VIP Coaching Office', tag: 'Facility' },
   { src: '/images/img20.png', caption: 'VIP Coaching Office', tag: 'Facility' },

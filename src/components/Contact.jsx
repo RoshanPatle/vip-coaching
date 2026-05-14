@@ -8,7 +8,7 @@ const contactDetails = [
     label: 'Address',
     lines: ['IRA Square, Vaibhav Complex – 2,', 'Block No. 31, Above Aai Sabhagruh,', 'Butibori, Nagpur – 441108'],
     color: 'from-red-600 to-red-800',
-    link: 'https://maps.google.com/?q=Vaibhav+Complex+Butibori+Nagpur',
+link: 'https://maps.app.goo.gl/Kjs9BxcJSwqMkF7R8?g_st=aw',
   },
   {
     icon: Phone,
@@ -78,7 +78,7 @@ const Contact = () => {
             ))}
 
             {/* Visit + Call CTAs */}
-            <a href="https://maps.google.com/?q=Vaibhav+Complex+Butibori+Nagpur"
+            <a href="https://maps.app.goo.gl/Kjs9BxcJSwqMkF7R8?g_st=aw"
               target="_blank" rel="noopener noreferrer"
               className="flex items-center justify-center w-full gap-2 py-4 text-sm font-bold text-white rounded-2xl btn-vip">
               <span>Get Directions – Visit Our Center</span>
@@ -98,7 +98,7 @@ const Contact = () => {
             <div className="relative overflow-hidden glass rounded-2xl" style={{ height: '320px' }}>
               <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-red-600 to-orange-500" />
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3723.55!2d79.0458!3d21.0821!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c104e76bffff%3A0x0!2sButibori%2C+Nagpur%2C+Maharashtra!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3726.6151085565175!2d78.9953240747118!3d20.927799291239598!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd497dd56887487%3A0x74d9dd30cbafa5b4!2sVIP%20COACHING%20CLASSES!5e0!3m2!1sen!2sin!4v1778720470060!5m2!1sen!2sin" 
                 width="100%" height="100%"
                 style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg)' }}
                 allowFullScreen="" loading="lazy"
