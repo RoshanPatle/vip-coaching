@@ -150,9 +150,9 @@ const Results = () => {
         <div className="grid grid-cols-1 gap-6 mb-10 md:grid-cols-2">
           <div className="overflow-hidden reveal-left img-card rounded-2xl p-6 md:p-10 h-[400px] 
   
-  md:h-[500px] 
-  lg:h-[700px]" >
-            <img src={activeYear === '2025' ? '/images/img8.jpeg' : '/images/img22.png'}
+  md:h-[600px] 
+  lg:h-[800px]" >
+            <img src={activeYear === '2025' ? '/images/img8.jpeg' : '/images/img25.jpg'}
               alt={`VIP Coaching ${activeYear} Results`}
               className="object-cover w-32 h-32 sm:w-48 sm:h-48 md:w-64 md:h-64 lg:w-80 lg:h-80" />
           </div>

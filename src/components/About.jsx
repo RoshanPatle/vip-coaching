@@ -25,75 +25,73 @@ const highlights = [
 const About = () => {
   const sectionRef = useScrollReveal();
   return (
-    <section id="about" ref={sectionRef} className="relative py-20 lg:py-28 overflow-hidden">
+    <section id="about" ref={sectionRef} className="relative py-20 overflow-hidden lg:py-28">
       <div className="absolute inset-0 bg-navy-900" />
       <div className="absolute top-0 left-0 right-0 h-px section-divider" />
       <div className="absolute bottom-0 left-0 right-0 h-px section-divider" />
-      <div className="absolute top-1/2 right-0 w-80 h-80 bg-red-700/5 rounded-full blur-3xl" />
+      <div className="absolute right-0 rounded-full top-1/2 w-80 h-80 bg-red-700/5 blur-3xl" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-14 reveal">
           <div className="inline-flex items-center gap-2 glass-red px-4 py-1.5 rounded-full mb-4">
-            <span className="text-xs font-bold text-red-400 uppercase tracking-widest">Why VIP?</span>
+            <span className="text-xs font-bold tracking-widest text-red-400 uppercase">Why VIP?</span>
           </div>
-          <h2 className="font-sora text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-4">
+          <h2 className="mb-4 text-3xl font-extrabold text-white font-sora sm:text-4xl lg:text-5xl">
             Our <span className="gradient-text">Salient Features</span>
           </h2>
-          <p className="text-slate-400 text-lg max-w-2xl mx-auto font-dm leading-relaxed">
+          <p className="max-w-2xl mx-auto text-lg leading-relaxed text-slate-400 font-dm">
             VIP Coaching Classes is built on a foundation of innovation, discipline and results.
-            Every feature is designed to give students the <span className="text-red-400 font-medium">VIP treatment</span> they deserve.
+            Every feature is designed to give students the <span className="font-medium text-red-400">VIP treatment</span> they deserve.
           </p>
         </div>
 
         {/* Feature cards 4-col grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
+        <div className="grid grid-cols-1 gap-5 mb-16 sm:grid-cols-2 lg:grid-cols-4">
           {features.map((f, i) => (
-            <div key={i} className="reveal glass rounded-2xl p-5 card-hover group relative overflow-hidden"
+            <div key={i} className="relative p-5 overflow-hidden reveal glass rounded-2xl card-hover group"
               style={{transitionDelay:`${i*70}ms`}}>
               <div className={`absolute inset-0 bg-gradient-to-br ${f.color} opacity-0 group-hover:opacity-5 transition-opacity duration-500`} />
               <div className={`w-11 h-11 rounded-xl bg-gradient-to-br ${f.color} flex items-center justify-center mb-4 shadow-lg group-hover:scale-110 transition-transform`}>
                 <f.icon size={20} className="text-white" />
               </div>
-              <h3 className="font-sora font-bold text-white text-sm mb-2 leading-tight">{f.title}</h3>
-              <p className="text-slate-400 text-xs font-dm leading-relaxed">{f.desc}</p>
+              <h3 className="mb-2 text-sm font-bold leading-tight text-white font-sora">{f.title}</h3>
+              <p className="text-xs leading-relaxed text-slate-400 font-dm">{f.desc}</p>
             </div>
           ))}
         </div>
 
         {/* Two-column: image + highlights */}
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid items-center gap-12 lg:grid-cols-2">
           {/* Image */}
           <div className="reveal-left">
-            <div className="relative rounded-3xl overflow-hidden" style={{height:'360px'}}>
-              <img src="/images/img2.jpeg" alt="VIP Coaching – Smart Board Teaching"
-                className="w-full h-full object-cover" />
+            <div className="relative overflow-hidden rounded-3xl" style={{height:'360px'}}>
+           <video autoPlay muted loop playsInline className="object-cover w-full h-full">
+  <source src="/video/vip_coaching_web_optimized.mp4" type="video/mp4" />
+</video>
               <div className="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-4">
-                <div className="glass-red px-4 py-2 rounded-xl">
-                  <p className="text-red-400 text-xs font-bold">📺 Smart Board Classroom</p>
-                  <p className="text-white text-sm font-semibold">Visual & Interactive Learning</p>
-                </div>
+                
               </div>
             </div>
           </div>
 
           {/* Highlights */}
-          <div className="reveal-right space-y-3">
-            <h3 className="font-sora font-bold text-2xl text-white mb-2">
+          <div className="space-y-3 reveal-right">
+            <h3 className="mb-2 text-2xl font-bold text-white font-sora">
               Everything Designed for <span className="gradient-text-blue">Your Success</span>
             </h3>
-            <p className="text-slate-400 font-dm mb-5 leading-relaxed">
+            <p className="mb-5 leading-relaxed text-slate-400 font-dm">
               At VIP Coaching Classes, every detail of our system — from meditation before lectures to IITian guest faculty — is designed to maximize student potential.
             </p>
             {highlights.map((item, i) => (
-              <div key={i} className="flex items-start gap-3 glass rounded-xl px-4 py-3 card-hover">
+              <div key={i} className="flex items-start gap-3 px-4 py-3 glass rounded-xl card-hover">
                 <CheckCircle2 size={16} className="text-red-400 mt-0.5 shrink-0" />
-                <span className="text-slate-300 text-sm font-dm">{item}</span>
+                <span className="text-sm text-slate-300 font-dm">{item}</span>
               </div>
             ))}
             <button onClick={() => document.getElementById('admission')?.scrollIntoView({behavior:'smooth'})}
-              className="mt-4 btn-vip px-6 py-3 rounded-xl font-semibold text-white text-sm w-full sm:w-auto">
+              className="w-full px-6 py-3 mt-4 text-sm font-semibold text-white btn-vip rounded-xl sm:w-auto">
               <span>Book Free Counseling →</span>
             </button>
           </div>

@@ -41,7 +41,7 @@ const faculty = [
     experience: '9+ Years',
     desc: 'Expert in Physics for Class 11–12, JEE & NEET. Makes complex mechanics, optics and electricity concepts intuitive and exam-ready.',
     image: '/images/img16.jpeg',
-    imgPosition: 'top',
+    imgPosition: 'center',
     color: 'from-indigo-500 to-purple-700',
     badge: '🔬 Physics Expert',
     badgeColor: 'from-indigo-500 to-purple-700',
